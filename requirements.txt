@@ -1,0 +1,6 @@
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
+pillow==13.0.0
+pycryptodome==4.8.0
+scapy==2.8.0

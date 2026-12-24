@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.DS_Store
+writeups/*/files/
+writeups/*/out/
+prep/
