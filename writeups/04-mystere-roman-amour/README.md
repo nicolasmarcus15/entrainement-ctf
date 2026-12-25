@@ -6,7 +6,7 @@
 | Catégorie | forensique · facile |
 | Auteur | mh4ckt3mh4ckt1c4s |
 | Fichier | `fichier-etrange.swp` (`python fetch.py 04-mystere-roman-amour`) |
-| Outils | file, vim, Aperi'Solve, zbarimg · Python (Pillow) |
+| Outils | file, vim · Python (NumPy, Pillow) |
 
 ## Énoncé
 
@@ -23,3 +23,14 @@
 > Le flag est la suite de ces éléments mis bout à bout, et séparés par un tiret du 6 (-), le tout enveloppé par `404CTF{...}`.
 >
 > Format du flag : `404CTF{PidDuProcessusCrashé-chemin/vers le/fichier-nomUser-nomDeLaMachine-contenuDuFichier}`
+
+## Ma méthode
+
+La commande `file` donne déjà quatre des cinq éléments : le PID, l'utilisatrice, la machine et le chemin du fichier. Elle indique aussi que c'est un fichier de secours de vim, donc vim peut récupérer le contenu :
+
+```bash
+vim -r fichier-etrange.swp -c 'w! recupere.png' -c 'q!'
+```
+
+On obtient une image de livre au lieu d'un texte. En gardant seulement le dernier bit du bleu de chaque pixel (`solve.py`), un QR code apparaît. Il contient le début du roman et le dernier morceau du flag.
+
