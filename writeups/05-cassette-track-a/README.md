@@ -14,6 +14,3 @@ On reçoit deux enregistrements : l'original, et une copie qui cache un message 
 ## Ma méthode
 
 La copie est l'original auquel on a ajouté un message, il faut donc soustraire les deux sons. Dans Audacity, j'ai inversé la piste `original`, puis exporté les deux pistes ensemble, ce qui les additionne. La musique s'annule et il reste un son très faible, que j'ai amplifié. Le message ne s'entend pas, il se lit sur le spectrogramme.
-
-## Ce que j'en retiens
-

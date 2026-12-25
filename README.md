@@ -1,6 +1,6 @@
 # Épreuves de CTF · CTF challenges
 
-J'ai participé le 5 décembre 2026 à TRACS, un hackathon coorganisé par ViaRézo, l'association réseau de CentraleSupélec, et la DGSE. La compétition accueillait près de 500 participants et était composée de problèmes informatiques, mais aussi d'épreuves physiques, à faire en vrai et pas sur un ordinateur. Les problèmes informatiques de type capture the flag (CTF) ont attiré ma curiosité, et c'est la motivation de ce dépôt GitHub.
+J'ai participé le 5 décembre 2026 à TRACS, un hackathon coorganisé par ViaRézo, l'association réseau de CentraleSupélec, et la DGSE. La compétition accueillait près de 500 participants et était composée de problèmes informatiques, mais aussi d'épreuves physiques, pas sur un ordinateur. Les problèmes informatiques de type capture the flag (CTF) ont attiré ma curiosité, et c'est la motivation de ce dépôt GitHub.
 
 Dans un CTF, on reçoit un fichier (une capture réseau, un message chiffré, un son, un signal radio) et il faut y retrouver un texte caché, le flag. Je souhaite apprendre à résoudre ce genre de problèmes et à me servir des outils qui vont avec, comme Wireshark ou Audacity. Quand c'est possible, je veux aussi refaire la solution en Python, pour comprendre ce que fait l'outil.
 
