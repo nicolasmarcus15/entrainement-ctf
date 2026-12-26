@@ -39,6 +39,30 @@ FILES = {
         (f"{HACKROPOLE}/filer/fcsc2021-hardware-waterfall/public_filer/waterfall.iq",
          "445c04fd72b33915bd694ebdf062c4083108848fa17e4a55c9ec6f3d54baa80d"),
     ],
+    "08-a-l-ancienne": [
+        (f"{HACKROPOLE}/challenges/fcsc2022-forensics-a-l-ancienne/public/cap",
+         "27117fc9487e8ca1a54f7d6a55f39b3223153451a8df41bb02488c2a99dbf059"),
+    ],
+    "09-note-de-bas-de-page": [
+        (f"{GITHUB_404}/404CTF-2023/main/AnalyseForensique/NoteDeBasDePage/backup.pst",
+         "9985d7aabc8e82372a1161bec10b1c1f40550d866fe514fe6d1870e64c684cea"),
+    ],
+    "10-le-petit-bain": [
+        (f"{GITHUB_404}/404CTF-2024/main/Cryptanalyse/le-petit-bain/challenge.py",
+         "93202c09881f7283adf2e7e8a2523146b93f839aa15195a8b1907aa7ec78f4ab"),
+    ],
+    "11-poor-random-1": [
+        (f"{GITHUB_404}/404CTF-2024/main/Cryptanalyse/prng1/challenge.zip",
+         "305e9b7283d4474334599a197af4e0c06bd61712fbc9f48df80c036d823ac235"),
+    ],
+    "12-castafiore": [
+        (f"{HACKROPOLE}/challenges/fcsc2024-hardware-castafiore/public/silent.wav",
+         "3fd5227c166cb5dc9ff748518c17b240d0e4987e255ddc4bfc09263b60388824"),
+    ],
+    "13-des-ptits-trous": [
+        (f"{HACKROPOLE}/challenges/fcsc2023-misc-des-ptits-trous/public/cards.tar.xz",
+         "e71512ce8f22a657baad831c2949e8fc4900353360619d0822b2ef5d15c31653"),
+    ],
 }
 
 

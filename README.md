@@ -17,6 +17,13 @@ Le règlement de TRACS interdit de publier ses épreuves. J'ai donc choisi des �
 | 5 | [Cassette track A](writeups/05-cassette-track-a) | 24h@CTF 2022 | stéganographie audio | Audacity | NumPy |
 | 6 | [Waterfall](writeups/06-waterfall) | FCSC 2021 | radio | Inspectrum | NumPy, Matplotlib |
 | + | [OSINT Exercise #001](writeups/07-gralhix-001) | Gralhix | OSINT | Google Maps, Street View | |
+| 8 | [À l'ancienne](writeups/08-a-l-ancienne) | FCSC 2022 | forensique réseau | | |
+| 9 | [Note de bas de page](writeups/09-note-de-bas-de-page) | 404 CTF 2023 | forensique | | |
+| 10 | [Le petit bain](writeups/10-le-petit-bain) | 404 CTF 2024 | crypto | | |
+| 11 | [Poor Random Number Generator 1/2](writeups/11-poor-random-1) | 404 CTF 2024 | crypto | | |
+| 12 | [Castafiore](writeups/12-castafiore) | FCSC 2024 | son, radio | | |
+| 13 | [Des p'tits trous](writeups/13-des-ptits-trous) | FCSC 2023 | divers | | |
+| + | [OSINT Exercise #029](writeups/14-gralhix-029) | Gralhix | OSINT | | |
 
 Chaque dossier contient l'énoncé. Les fichiers des épreuves ne sont pas copiés ici : `fetch.py` les télécharge depuis leur source et vérifie leur empreinte.
 
