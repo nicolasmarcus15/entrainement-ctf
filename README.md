@@ -21,9 +21,9 @@ Le règlement de TRACS interdit de publier ses épreuves. J'ai donc choisi des �
 | 9 | [Note de bas de page](writeups/09-note-de-bas-de-page) | 404 CTF 2023 | forensique | | |
 | 10 | [Le petit bain](writeups/10-le-petit-bain) | 404 CTF 2024 | crypto | | Python |
 | 11 | [Poor Random Number Generator 1/2](writeups/11-poor-random-1) | 404 CTF 2024 | crypto | | |
-| 12 | [Castafiore](writeups/12-castafiore) | FCSC 2024 | son, radio | | |
+| 12 | [Castafiore](writeups/12-castafiore) | FCSC 2024 | son, radio | Audacity | Python |
 | 13 | [Des p'tits trous](writeups/13-des-ptits-trous) | FCSC 2023 | divers | | |
-| + | [OSINT Exercise #029](writeups/14-gralhix-029) | Gralhix | OSINT | | |
+| + | [OSINT Exercise #029](writeups/14-gralhix-029) | Gralhix | OSINT | Google | |
 
 Chaque dossier contient l'énoncé. Les fichiers des épreuves ne sont pas copiés ici : `fetch.py` les télécharge depuis leur source et vérifie leur empreinte.
 

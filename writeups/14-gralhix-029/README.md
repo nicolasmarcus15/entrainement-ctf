@@ -17,6 +17,6 @@ La photo est sur la page de l'exercice.
 
 ## Ma méthode
 
-J'ai relevé les mots lisibles sur la photo et je les ai cherchés sur Google. C'est un roman, lu en e-book.
+J'ai relevé les mots lisibles sur la photo et je les ai cherchés sur Google. C'est un roman, lu en e-book donc on le trouve avec la recherche mot-cle.
 
-Pour le train, le texte est en anglais, donc j'ai cherché du côté de l'Angleterre et regardé les différents modèles de trains. Je n'ai pas trouvé le numéro de siège.
+Pour le train, le texte est en anglais, donc j'ai cherché du côté de l'Angleterre et regardé les différents modèles de trains. Je n'ai cependant pas trouvé le numéro de siège.
