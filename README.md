@@ -24,6 +24,12 @@ Le règlement de TRACS interdit de publier ses épreuves. J'ai donc choisi des �
 | 12 | [Castafiore](writeups/12-castafiore) | FCSC 2024 | son, radio | Audacity | Python |
 | 13 | [Des p'tits trous](writeups/13-des-ptits-trous) | FCSC 2023 | divers | | |
 | + | [OSINT Exercise #029](writeups/14-gralhix-029) | Gralhix | OSINT | Google | |
+| 15 | [QRCode](writeups/15-qrcode) | FCSC 2022 | divers | | |
+| 16 | [Petites Notes](writeups/16-petites-notes) | FCSC 2019 | forensique réseau | | |
+| 17 | [Dérèglement](writeups/17-dereglement) | FCSC 2021 | forensique | | |
+| 18 | [FFTea](writeups/18-fftea) | FCSC 2024 | radio | | |
+| 19 | [La PIN](writeups/19-la-pin) | FCSC 2021 | crypto | | |
+| 20 | [SMIC (2)](writeups/20-smic-2) | FCSC 2020 | crypto | | |
 
 Chaque dossier contient l'énoncé. Les fichiers des épreuves ne sont pas copiés ici : `fetch.py` les télécharge depuis leur source et vérifie leur empreinte.
 

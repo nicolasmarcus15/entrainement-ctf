@@ -1,0 +1,21 @@
+# SMIC (2)
+
+| | |
+|---|---|
+| Source | FCSC 2020, archivé sur [Hackropole](https://hackropole.fr/fr/challenges/crypto/fcsc2020-crypto-smic-2/) |
+| Catégorie | crypto · intro |
+| Auteur | Cryptanalyse |
+
+## Énoncé
+
+> La sécurité du cryptosystème RSA repose sur un problème calculatoire bien connu.
+>
+> On vous demande de déchiffrer le “message” chiffré `c` ci-dessous pour retrouver le “message” en clair `m` associé à partir de la clé publique `(n, e)`.
+>
+> Valeurs :
+>
+> - `e = 65537`
+> - `n = 632459103267572196107100983820469021721602147490918660274601`
+> - `c = 63775417045544543594281416329767355155835033510382720735973`
+>
+> Le flag est `FCSC{xxxx}` où `xxxx` est remplacé par la valeur de `m` en écriture décimale.

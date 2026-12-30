@@ -63,6 +63,30 @@ FILES = {
         (f"{HACKROPOLE}/challenges/fcsc2023-misc-des-ptits-trous/public/cards.tar.xz",
          "e71512ce8f22a657baad831c2949e8fc4900353360619d0822b2ef5d15c31653"),
     ],
+    "15-qrcode": [
+        (f"{HACKROPOLE}/challenges/fcsc2022-misc-qrcode/public/flag.png",
+         "819c672647ba453b174297957a483b0cfa2d54f1d79a0dd1c3ffa6bec57f559f"),
+    ],
+    "16-petites-notes": [
+        (f"{HACKROPOLE}/challenges/fcsc2019-forensics-petites-notes/public/petites-notes.pcapng",
+         "361bd82027f20c130895701c4b0874d087dfa342359b729d19c8cc2098543f9d"),
+    ],
+    "17-dereglement": [
+        (f"{HACKROPOLE}/challenges/fcsc2021-forensics-dereglement/public/2021-fcsc-reglement_de_participation.docx",
+         "7538e4b5a4b392e6810e1bd6360dcf000424cf66c6b1dcc8f296751785c1b020"),
+    ],
+    "18-fftea": [
+        (f"{HACKROPOLE}/challenges/fcsc2024-hardware-fftea/public/fftea",
+         "8462002efc548f92c9523d2c886cc8b056d1660f74984a4f85353193a82b61d5"),
+        (f"{HACKROPOLE}/challenges/fcsc2024-hardware-fftea/public/craft_signal.py",
+         "8afb4d7ad4f4d980a01f60b118c55e89744471a2b5d292627baac4806f170281"),
+    ],
+    "19-la-pin": [
+        (f"{HACKROPOLE}/challenges/fcsc2021-crypto-lapin/public/lapin.py",
+         "e707023e08c9277c9b8c2780b354a0fd9eb99dfe0851920bb165e700031916b9"),
+        (f"{HACKROPOLE}/challenges/fcsc2021-crypto-lapin/public/output.txt",
+         "c86cb72fb89811cab60b17ae4dc46c7a1a79c99ea7247ccea4c2026574449306"),
+    ],
 }
 
 
